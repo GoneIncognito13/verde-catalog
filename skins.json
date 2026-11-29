@@ -1109,7 +1109,7 @@
     {
      "id": "akai_021",
      "skin_name": "Patrick",
-     "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/Uploads/images (19).jpeg",
+     "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/Uploads/images%20(19).jpeg",
      "script": "https://raw.githubusercontent.com/rahasia55/New-Default-skin/main/akai%20x%20patrick.zip",
      "featured": false,
      "enabled": true,
@@ -4772,6 +4772,32 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 25159261
+    },
+    {
+     "id": "alpha_046",
+     "skin_name": "Revenant of Roses (Transforming)",
+     "image": "https://pbs.twimg.com/media/GlboX4PbkAAXXgh?format=jpg&name=small",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/alpha_def_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "alpha",
+       "name": "alpha",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "fighter",
+       "name": "fighter",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 58962518
     }
    ]
   },
@@ -6773,6 +6799,32 @@
      "check": "good",
      "check_date": "2026-11-24",
      "check_notes": []
+    },
+    {
+     "id": "alucard_089",
+     "skin_name": "Obsidian Blade (Transforming)",
+     "image": "https://cdn.jsdelivr.net/gh/Mexi23/Feb_2026@main/orca-image-1328348968.jpeg.jpeg",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/alucard_def_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "alucard",
+       "name": "alucard",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "fighter",
+       "name": "fighter",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 52710620
     }
    ]
   },
@@ -21517,7 +21569,7 @@
     {
      "id": "brody_023",
      "skin_name": "APBren",
-     "image": "https://github.com/kurakura5555/kumpulan/raw/main/uploads/images (9)-picsay.png",
+     "image": "https://pbs.twimg.com/media/GWtKVLdb0AAWoYw?format=jpg&name=large",
      "script": "https://raw.githubusercontent.com/n3wz1ips/D3f4ultSk1n/main/brody%20champion.zip",
      "featured": false,
      "enabled": true,
@@ -27110,7 +27162,7 @@
     {
      "id": "chou_055",
      "skin_name": "Naruto",
-     "image": "https://github.com/kurakura5555/kumpulan/raw/main/uploads/a6c8ec3c4037aaed2419651edd677554.jpg",
+     "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero1273-portrait.png/revision/latest/scale-to-width-down/150?cb=20250411101452",
      "script": "https://raw.githubusercontent.com/rahasia55/New-Default-skin/main/chou%20x%20naruto.zip",
      "featured": false,
      "enabled": true,
@@ -40207,6 +40259,32 @@
      "check": "good",
      "check_date": "2026-11-24",
      "check_notes": []
+    },
+    {
+     "id": "fanny_069",
+     "skin_name": "Galactic Starhawk (Transforming)",
+     "image": "https://cdn.jsdelivr.net/gh/Mexi23/New_added@main/fanny.png",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/fanny_def_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "fanny",
+       "name": "fanny",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "assassin",
+       "name": "assassin",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 49687033
     }
    ]
   },
@@ -44266,6 +44344,32 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 20174110
+    },
+    {
+     "id": "freya_032",
+     "skin_name": "Blaze of Dawn",
+     "image": "https://raw.githubusercontent.com/Opoad55/upluad/main/freya%20m8.jpg",
+     "script": "https://github.com/Opoad55/upluad/releases/download/assets/freya.m8.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source": "bs",
+     "size": 47959521,
+     "added": "2026-11-29"
+    },
+    {
+     "id": "freya_033",
+     "skin_name": "Ardent Blaze",
+     "image": "https://raw.githubusercontent.com/Opoad55/upluad/main/freya%20prime.jpg",
+     "script": "https://github.com/Opoad55/upluad/releases/download/assets/freya.prime.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [],
+     "name": "",
+     "source": "bs",
+     "size": 71094679,
+     "added": "2026-11-29"
     }
    ]
   },
@@ -47556,7 +47660,7 @@
     },
     {
      "id": "granger_023",
-     "skin_name": "Cosmic Finality",
+     "skin_name": "Cosmic Finality v2",
      "image": "https://bmt95.store/wp-content/uploads/2026/09/Granger-prime.jpg",
      "script": "https://bmt95.store/wp-content/uploads/2026/09/GRANGER-PRIME.zip",
      "featured": false,
@@ -48416,6 +48520,32 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 33837698
+    },
+    {
+     "id": "granger_059",
+     "skin_name": "Cosmic Finality (Prime)",
+     "image": "https://cdn.jsdelivr.net/gh/zetsuya05/january@main/granger_primeimage.jpg",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/granger_def_prime.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "granger",
+       "name": "granger",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "marksman",
+       "name": "marksman",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 50485207
     }
    ]
   },
@@ -59829,7 +59959,7 @@
     {
      "id": "helcurt_038",
      "skin_name": "Fatal Stinger",
-     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Helcurt-Fatal-Stinger.png",
+     "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Hero514-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165335",
      "script": "https://github.com/Sparkies01/DownloadScript/releases/download/visual-helcurt/Helcurt-Fatal-Stinger.zip",
      "featured": false,
      "enabled": true,
@@ -78360,7 +78490,7 @@
     {
      "id": "lapu-lapu_020",
      "skin_name": "Custom Summer",
-     "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/lapu summer.png",
+     "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/lapu%20summer.png",
      "script": "https://raw.githubusercontent.com/jtsonnl/L3Engk4pps/main/uploads/lapu lapu custom summer.zip",
      "featured": false,
      "enabled": true,
@@ -82683,6 +82813,32 @@
      "check": "good",
      "check_date": "2026-11-24",
      "check_notes": []
+    },
+    {
+     "id": "lesley_059",
+     "skin_name": "Angelic Agent (Transforming)",
+     "image": "https://cdn.jsdelivr.net/gh/Mexi23/New_added@main/leslie.png",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/Leslie_def_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "lesley",
+       "name": "lesley",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "marksman",
+       "name": "marksman",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 56022367
     }
    ]
   },
@@ -84942,7 +85098,7 @@
     {
      "id": "lukas_008",
      "skin_name": "Orochi Chris",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs8c3qrCdk1lTyIiFFe56n0qqkgeYAjyAmgqOxWHNi2UvlCRSQCop8LZM&s=10",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Custom/Splash/Lukas%20-%20Orochi%20Chris.png",
      "script": "https://raw.githubusercontent.com/rahasia55/New-Default-skin/main/lukas%20x%20orochi%20chris.zip",
      "featured": false,
      "enabled": true,
@@ -92240,7 +92396,7 @@
     {
      "id": "minsitthar_003",
      "skin_name": "Crimson Lion",
-     "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Hero744-portrait.png/revision/latest?cb=20230623125755",
+     "image": "https://github.com/Nbs2023/NewFighter/raw/main/Minsittar%20starlight.png",
      "script": "https://raw.githubusercontent.com/tin0521/ff/main/minsithar_crimson.zip",
      "featured": false,
      "enabled": true,
@@ -100770,6 +100926,32 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 19680766
+    },
+    {
+     "id": "obsidia_014",
+     "skin_name": "Aspirant",
+     "image": "https://github.com/Mexi23/nov_2026/raw/refs/heads/main/Screenshot_20261129-190653_Google.jpg",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/obsidia_def_aspirant.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "obsidia",
+       "name": "obsidia",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "marksman",
+       "name": "marksman",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 82418513
     }
    ]
   },
@@ -103261,7 +103443,7 @@
     },
     {
      "id": "paquito_012",
-     "skin_name": "Manny Pacquiao",
+     "skin_name": "Manny Pacquiao incomplete backup",
      "image": "https://github.com/MametGaming/GB_FIGHTER/raw/main/Paquito%F0%9F%94%B8many%20paquiao.jpg",
      "script": "https://raw.githubusercontent.com/SourceBMT95/NEWFIGHTER/main/PAQUITO%F0%9F%94%B8Manny%20Pacquiau.zip",
      "featured": false,
@@ -111553,7 +111735,7 @@
     },
     {
      "id": "saber_011",
-     "skin_name": "Onimaru",
+     "skin_name": "Onimaru(Old)",
      "image": "https://github.com/MametGaming/GB_ASS/raw/main/Saber%20epic%F0%9F%94%B8onimaru.jpg",
      "script": "https://raw.githubusercontent.com/SourceBMT95/NEWASSASSIN/main/SABER%20EPIC%F0%9F%94%B8Onimaru.zip",
      "featured": false,
@@ -111601,7 +111783,7 @@
     },
     {
      "id": "saber_014",
-     "skin_name": "Onimaru",
+     "skin_name": "Onimaru(Old)",
      "image": "https://github.com/Mornwish/GAMBAR/raw/main/SABER/Saber%20luckybox.png",
      "script": "https://raw.githubusercontent.com/Mornwish/Default/main/SABER/SABER%20LUCKYBOX.zip",
      "featured": false,
@@ -112299,6 +112481,32 @@
      "check": "good",
      "check_date": "2026-11-24",
      "check_notes": []
+    },
+    {
+     "id": "saber_043",
+     "skin_name": "Codename Storm (Transforming)",
+     "image": "https://cdn.jsdelivr.net/gh/Mexica23/april_images@main/saber_legendPor.jpg",
+     "script": "https://raw.githubusercontent.com/zetsuya05/nov29/main/saber_def_legend.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "saber",
+       "name": "saber",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "assassin",
+       "name": "assassin",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "skinix",
+     "added": "2026-11-29",
+     "size": 53386237
     }
    ]
   },
@@ -112912,7 +113120,7 @@
     {
      "id": "selena_027",
      "skin_name": "Nezoku",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZqR__LvIbf7RGd-pkodDGk8kPd71LLz_cQg&usqp=CAU",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Custom/Splash/Selena%20-%20Nezoku.png",
      "script": "https://raw.githubusercontent.com/rahasia55/New-Default-skin/main/selena%20x%20nezuko.zip",
      "featured": false,
      "enabled": true,
@@ -113904,7 +114112,7 @@
     {
      "id": "selena_067",
      "skin_name": "Nezuko",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6R7Mokkz1hwx38zdWNDXsjJ3wU5e5MEqnt9-1_-d4qcNvB8y7t9R5ey4&s=10",
+     "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero631-portrait.png/revision/latest?cb=20240122041957",
      "script": "https://raw.githubusercontent.com/missnapokita/march-2025/main/selena%20nezuko.zip",
      "featured": false,
      "enabled": true,
@@ -123612,7 +123820,7 @@
     {
      "id": "vexana_023",
      "skin_name": "Kishin Densetsu",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFmTZur5LGdBFVfOnhOVWuHvn7G69RqNyTrifLUqhWr0WXq0w6jM1g3g2&s=10",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Custom/Splash/Vexana%20-%20Kishin%20Densetsu.png",
      "script": "https://raw.githubusercontent.com/rahasia55/New-Default-skin/main/vexana%20x%20kishin%20densetsu.zip",
      "featured": false,
      "enabled": true,
@@ -131106,6 +131314,188 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 27115550
+    },
+    {
+     "id": "zetian_016",
+     "skin_name": "Timeless Jade",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Timeless-Jade.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Timeless-Jade.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 46320491
+    },
+    {
+     "id": "zetian_017",
+     "skin_name": "Sunset Luminance",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Sunset-Luminance.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Sunset-Luminance.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 36069769
+    },
+    {
+     "id": "zetian_018",
+     "skin_name": "Heavenly Splendor",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Heavenly-Splendor.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Heavenly-Splendor.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 22969454
+    },
+    {
+     "id": "zetian_019",
+     "skin_name": "Golden Luminance",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Golden-Luminance.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Golden-Luminance.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 70969100
+    },
+    {
+     "id": "zetian_020",
+     "skin_name": "Empress of the Sands",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Empress-of-the-Sands.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Empress-of-the-Sands.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 59057091
+    },
+    {
+     "id": "zetian_021",
+     "skin_name": "Elysian Luminance",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Elysian-Luminance.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Elysian-Luminance.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 72480699
+    },
+    {
+     "id": "zetian_022",
+     "skin_name": "Backup",
+     "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main/Heroes/Splash/Zetian-Sunset-Luminance.png",
+     "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Skins/Visual/Zetian/Zetian-Backup.zip",
+     "featured": false,
+     "enabled": true,
+     "tags": [
+      {
+       "id": "zetian",
+       "name": "zetian",
+       "icon": "",
+       "file": ""
+      },
+      {
+       "id": "mage",
+       "name": "mage",
+       "icon": "",
+       "file": ""
+      }
+     ],
+     "name": "",
+     "source": "nix",
+     "added": "2026-11-29",
+     "size": 65837193
     }
    ]
   },
@@ -133599,5 +133989,5 @@
    ]
   }
  ],
- "updated": "2026-11-27"
+ "updated": "2026-11-29"
 }

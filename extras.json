@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "recalls": [
   {
    "id": "default_recall",
@@ -25137,7 +25137,7 @@
   {
    "id": "k_o_97_kof",
    "name": "K.O 97'kof",
-   "image": "https://raw.githubusercontent.com/WG170320/Effects-Images/main/Elimination/KOF%E2%80%99%EF%BC%99%EF%BC%97.jpeg",
+   "image": "",
    "script": "https://raw.githubusercontent.com/injctr/EL1M1N4TI0N/main/Classic%20-%20K.O%2097'kof.zip",
    "enabled": true,
    "source": "masterkit",
@@ -28275,7 +28275,7 @@
   {
    "id": "classic_restore_original",
    "name": "Classic (restore original)",
-   "image": "https://raw.githubusercontent.com/Sparkies01/DownloadImages/main",
+   "image": "",
    "script": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/main/Effects/Trail/Backup.zip",
    "enabled": true,
    "source": "nix",
@@ -29497,7 +29497,7 @@
   {
    "id": "alucard_legend",
    "name": "Alucard Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail alucard legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20alucard%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/Trail%20Alucard%20Legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29510,7 +29510,7 @@
   {
    "id": "arlot_starlight",
    "name": "Arlot Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/arlot starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/arlot%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20arlot%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29523,7 +29523,7 @@
   {
    "id": "beatrix_m4",
    "name": "beatrix M4",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/beatrix m4.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/beatrix%20m4.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20beatrix%20m4.zip",
    "enabled": true,
    "source": "bs",
@@ -29536,7 +29536,7 @@
   {
    "id": "edith_starlight",
    "name": "Edith Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/edith starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/edith%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20edith%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29549,7 +29549,7 @@
   {
    "id": "franco_legend",
    "name": "Franco Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/franco legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/franco%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20franco%20legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29562,7 +29562,7 @@
   {
    "id": "gord_legend",
    "name": "Gord Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/gord legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/gord%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20gord%20legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29575,7 +29575,7 @@
   {
    "id": "gusion_legend",
    "name": "Gusion Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/gusion legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/gusion%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20gusion%20legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29588,7 +29588,7 @@
   {
    "id": "layla_starlight",
    "name": "Layla Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/layla starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/layla%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20layla%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29601,7 +29601,7 @@
   {
    "id": "melissa_starlight",
    "name": "Melissa Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/melissa starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/melissa%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20melissa%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29614,7 +29614,7 @@
   {
    "id": "minsitthar_starlight",
    "name": "Minsitthar Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/minitstar starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/minitstar%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20ministar%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29627,7 +29627,7 @@
   {
    "id": "roger_m3",
    "name": "Roger M3",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/roger m3.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/roger%20m3.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20roger%20m3.zip",
    "enabled": true,
    "source": "bs",
@@ -29640,7 +29640,7 @@
   {
    "id": "roger_prime",
    "name": "Roger Prime",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/roger prime.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/roger%20prime.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20roger%20prime.zip",
    "enabled": true,
    "source": "bs",
@@ -29653,7 +29653,7 @@
   {
    "id": "saber_legend",
    "name": "Saber Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/saber legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/saber%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20saber%20legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29666,7 +29666,7 @@
   {
    "id": "thamuz_starlight",
    "name": "Thamuz Starlight",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/thamuz starlight.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/thamuz%20starlight.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20thamuz%20starlight.zip",
    "enabled": true,
    "source": "bs",
@@ -29679,7 +29679,7 @@
   {
    "id": "valir_legend",
    "name": "Valir Legend",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/valir legend.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/valir%20legend.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20valir%20legend.zip",
    "enabled": true,
    "source": "bs",
@@ -29692,7 +29692,7 @@
   {
    "id": "yuzhong_m5",
    "name": "YuZhong M5",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/yu zhong m5.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/yu%20zhong%20m5.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20yuzhong%20m5.zip",
    "enabled": true,
    "source": "bs",
@@ -29705,7 +29705,7 @@
   {
    "id": "yuzhong_prime",
    "name": "YuZhong Prime",
-   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/yuzhong prime.gif",
+   "image": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/yuzhong%20prime.gif",
    "script": "https://github.com/jtsonnl/L3Engk4pps/raw/main/uploads/trail%20yuzhong%20prime.zip",
    "enabled": true,
    "source": "bs",
@@ -44918,7 +44918,7 @@
   {
    "id": "navi_id_2025_on_genius",
    "name": "NAVI ID 2025 (on Genius!)",
-   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Battle_Emote_-_NAVI-ID%402025.png/revision/latest?cb=20250321125119",
+   "image": "",
    "script": "https://raw.githubusercontent.com/azizboy2007/BATTLE-EFFECT/main/EMOTE%20NAVI%20ID%202025.zip",
    "enabled": true,
    "source": "nut",
@@ -48118,7 +48118,7 @@
   {
    "id": "tlid_2025_on_genius",
    "name": "TLID 2025 (on Genius!)",
-   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Battle_Emote_-_TLID-ID%402025.png/revision/latest?cb=20250321125119",
+   "image": "",
    "script": "https://raw.githubusercontent.com/azizboy2007/BATTLE-EFFECT/main/EMOTE%20TLID%202025.zip",
    "enabled": true,
    "source": "nut",
@@ -48216,7 +48216,7 @@
   {
    "id": "tlph_2025_on_genius",
    "name": "TLPH 2025 (on Genius!)",
-   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Battle_Emote_-_TLPH-PH%402025.png/revision/latest?cb=20250321125127",
+   "image": "",
    "script": "https://raw.githubusercontent.com/azizboy2007/BATTLE-EFFECT/main/EMOTE%20TLPH%202025.zip",
    "enabled": true,
    "source": "nut",
@@ -49906,6 +49906,16 @@
    "check": "good",
    "check_date": "2026-11-08",
    "check_notes": []
+  },
+  {
+   "id": "blaze_of_dawn_freya",
+   "name": "Blaze of Dawn (Freya)",
+   "image": "https://github.com/Mr-Nutcracker/RadKits/raw/main/RadiantKitsDefault.png",
+   "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/RadiantKits/Rad_Freya_Nutx_Skin13.zip",
+   "enabled": true,
+   "source": "nut",
+   "added": "2026-11-29",
+   "size": 1960794
   }
  ],
  "notifications": [
