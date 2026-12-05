@@ -205509,6 +205509,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 27195680
+    },
+    {
+     "id": "kadita_atlantean_princess_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1752.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 41600033
     }
    ],
    "source": "nix"
@@ -205673,6 +205685,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 28064726
+    },
+    {
+     "id": "kadita_white_robin_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1753.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 41252259
     }
    ],
    "source": "nix"
@@ -205837,6 +205861,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 28064725
+    },
+    {
+     "id": "kadita_hydromancer_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1755.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 41731177
     }
    ],
    "source": "nix"
@@ -206001,6 +206037,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 28064711
+    },
+    {
+     "id": "kadita_heart_of_the_sea_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1756.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 44102660
     }
    ],
    "source": "nix"
@@ -206159,6 +206207,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 28064676
+    },
+    {
+     "id": "kadita_maiden_of_the_tide_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1757.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 44162950
     }
    ],
    "source": "nix"
@@ -268253,6 +268313,18 @@
      "source": "nix",
      "added": "2026-11-23",
      "size": 4251045
+    },
+    {
+     "id": "kadita_ocean_goddess_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1751.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 42330620
     }
    ],
    "source": "nut"
@@ -328052,7 +328124,30 @@
     }
    ],
    "source": "nix"
+  },
+  {
+   "id": "kadita_anthem_of_tides",
+   "hero": "Kadita",
+   "base_name": "Anthem of Tides",
+   "base_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+   "backup_script": "",
+   "enabled": true,
+   "targets": [
+    {
+     "id": "kadita_anthem_of_tides_to_katara",
+     "name": "Katara",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnuVZga6eKOSfHWsnZbTGBEmDVr5XoQiRF9JaDQGsyRQCQUvkN79GwI8&s=10",
+     "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/o/1758-to-1754.zip",
+     "type": "skin",
+     "enabled": true,
+     "skin_tags": [],
+     "source": "nut",
+     "added": "2026-12-05",
+     "size": 41886038
+    }
+   ],
+   "source": "nut"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
