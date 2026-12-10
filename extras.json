@@ -1,0 +1,8154 @@
+{
+ "version": 1,
+ "updated": "2026-12-07",
+ "recalls": [
+  {
+   "name": "Default Recall",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Classic_Recall_Effect.png/revision/latest?cb=20211204090007"
+  },
+  {
+   "name": "Abyssal Thunder",
+   "enabled": true
+  },
+  {
+   "name": "Alpha Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Darkest_Return_Recall_Effect.png/revision/latest?cb=20211203171023"
+  },
+  {
+   "name": "Angela Annual Star",
+   "enabled": true
+  },
+  {
+   "name": "Aspirant",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Return_of_Hope_Recall_Effect.png/revision/latest?cb=20220126132155"
+  },
+  {
+   "name": "Aspirants",
+   "enabled": true
+  },
+  {
+   "name": "Attack On Titan",
+   "enabled": true
+  },
+  {
+   "name": "Beatrix Prime",
+   "enabled": true
+  },
+  {
+   "name": "Black Vold",
+   "enabled": true
+  },
+  {
+   "name": "Blazing",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Blazing_West_Recall_Effect.png/revision/latest?cb=20211204084612"
+  },
+  {
+   "name": "Champion Here",
+   "enabled": true
+  },
+  {
+   "name": "Champion Return",
+   "enabled": true
+  },
+  {
+   "name": "Christmas",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Christmas_Recall_Effect.png/revision/latest?cb=20211204090315"
+  },
+  {
+   "name": "Dashing Cat",
+   "enabled": true
+  },
+  {
+   "name": "Dragon",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Dragon_Mark_Recall_Effect.png/revision/latest?cb=20211204083954"
+  },
+  {
+   "name": "Ducati",
+   "enabled": true
+  },
+  {
+   "name": "Emerald Road",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Emerald_Road_Recall_Effect.png/revision/latest?cb=20211204090253"
+  },
+  {
+   "name": "Esport Evos",
+   "enabled": true
+  },
+  {
+   "name": "Esport Fcon",
+   "enabled": true
+  },
+  {
+   "name": "Esport Geek",
+   "enabled": true
+  },
+  {
+   "name": "Esport Rsg Ph",
+   "enabled": true
+  },
+  {
+   "name": "Esport Tlid",
+   "enabled": true
+  },
+  {
+   "name": "Esport Tlph",
+   "enabled": true
+  },
+  {
+   "name": "Ethereal Butterfly",
+   "enabled": true
+  },
+  {
+   "name": "Evos",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/M1_Champion_Recalling_Effect.png/revision/latest?cb=20211204084027"
+  },
+  {
+   "name": "Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Fire_Crown_Recall_Effect.png/revision/latest?cb=20211204085112"
+  },
+  {
+   "name": "Flcn",
+   "enabled": true
+  },
+  {
+   "name": "Fnog Onic",
+   "enabled": true
+  },
+  {
+   "name": "Fortification Return",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend",
+   "enabled": true
+  },
+  {
+   "name": "Freya Legend",
+   "enabled": true
+  },
+  {
+   "name": "Golden Egg",
+   "enabled": true
+  },
+  {
+   "name": "Guin Legend",
+   "enabled": true
+  },
+  {
+   "name": "Halloween",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Halloween_Recall_Effect.png/revision/latest?cb=20211204090139"
+  },
+  {
+   "name": "Hellokity",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Recall_Wonder_Park_Recall_Effect.png/revision/latest?cb=20220307094022"
+  },
+  {
+   "name": "Homebound Lily",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Homebound_Lily_Recall_Effect.png/revision/latest?cb=20211204082711"
+  },
+  {
+   "name": "Itachi",
+   "enabled": true
+  },
+  {
+   "name": "KOF97",
+   "enabled": true
+  },
+  {
+   "name": "King Of Fighters",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3d/The_King_Of_Fighters_Recall_Effect.png/revision/latest?cb=20211204084259"
+  },
+  {
+   "name": "Lance Hero",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/The_Return_of_The_Sword_Recall_Effect.png/revision/latest?cb=20211204084711"
+  },
+  {
+   "name": "Leomord Abyss",
+   "enabled": true
+  },
+  {
+   "name": "Leomord Ducati",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Light_%26_Dark_Recall_Effect.png/revision/latest?cb=20211204090039"
+  },
+  {
+   "name": "Lucky Golden Egg",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend",
+   "enabled": true
+  },
+  {
+   "name": "M1 Glory",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/2019_M1_Glory_Recall_Effect.png/revision/latest?cb=20211204085025"
+  },
+  {
+   "name": "M2 Champion",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/M2_Champion_Recalling_Effect.png/revision/latest?cb=20210907052517"
+  },
+  {
+   "name": "M2 Glory",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/M2_Glory_Recall_Effect.png/revision/latest?cb=20211204084440"
+  },
+  {
+   "name": "M3 Savege Return",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/M3_Savage_Return_Recall_Effect.png/revision/latest?cb=20211204083700"
+  },
+  {
+   "name": "M5",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime",
+   "enabled": true
+  },
+  {
+   "name": "MCL Tournament",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/MCL_Tournament_Recall_Effect.png/revision/latest?cb=20220219110728"
+  },
+  {
+   "name": "MSC Tournament",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/MSC_Tournament_Recall_Effect.png/revision/latest?cb=20211204085619"
+  },
+  {
+   "name": "Misbenders",
+   "enabled": true
+  },
+  {
+   "name": "Moskov Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Foreboding_Return_Recall_Effect.png/revision/latest?cb=20220626162832"
+  },
+  {
+   "name": "Mworld",
+   "enabled": true
+  },
+  {
+   "name": "Navi",
+   "enabled": true
+  },
+  {
+   "name": "Neo Best",
+   "enabled": true
+  },
+  {
+   "name": "NeoBeast",
+   "enabled": true
+  },
+  {
+   "name": "Nexus Sea",
+   "enabled": true
+  },
+  {
+   "name": "Oriental",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/The_Oriental_Fighters_Recall_Effect.png/revision/latest?cb=20211204085044"
+  },
+  {
+   "name": "Part Star",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Party_Star_Recall_Effect.png/revision/latest?cb=20211204084334"
+  },
+  {
+   "name": "Party King",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Party_King_Recall_Effect.png/revision/latest?cb=20211204084739"
+  },
+  {
+   "name": "Rbl",
+   "enabled": true
+  },
+  {
+   "name": "Recall Atomic",
+   "enabled": true
+  },
+  {
+   "name": "Recall Jujutsu Kaisen",
+   "enabled": true
+  },
+  {
+   "name": "Recall Lesley Anual",
+   "enabled": true
+  },
+  {
+   "name": "Return Of The Futur",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d3/Return_of_the_Future_Recall_Effect.png/revision/latest?cb=20210712122341"
+  },
+  {
+   "name": "Return Of The Storm",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e4/Return_of_the_Storm_Recall_Effect.png/revision/latest?cb=20211204084352"
+  },
+  {
+   "name": "Rhythmic Echo",
+   "enabled": true
+  },
+  {
+   "name": "SabeR",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/S.A.B.E.R_Skin_Exclusive_Recall_Effect.png/revision/latest?cb=20211204084143"
+  },
+  {
+   "name": "Seal Of Enternal Flower",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Seal_of_Eternal_Flower_Recall_Effect.png/revision/latest?cb=20211204084857"
+  },
+  {
+   "name": "Seal of Anvil",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Seal_of_Anvil_Crawlers_Recall_Effect.png/revision/latest?cb=20211204084955"
+  },
+  {
+   "name": "Seiya",
+   "enabled": true
+  },
+  {
+   "name": "Selena Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Enticing_Return_Recall_Effect.png/revision/latest?cb=20220115045433"
+  },
+  {
+   "name": "Sky Guardian",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/98/Sky_Guardian_Recall_Effect.png/revision/latest?cb=20211204085328"
+  },
+  {
+   "name": "Snowman",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Snowman_Recall_Effect.png/revision/latest?cb=20211204084915"
+  },
+  {
+   "name": "Soul Vessels",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Spring_Festival_Recall_Effect.png/revision/latest?cb=20211204085645"
+  },
+  {
+   "name": "Star",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Starlight_Recall_Effect.png/revision/latest?cb=20211204085542"
+  },
+  {
+   "name": "StarWars",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/MLBB_x_Star_Wars_Recall_Effect.png/revision/latest?cb=20210712121945"
+  },
+  {
+   "name": "Summer Gala",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Summer_Gala_Recall_Effect.png/revision/latest?cb=20211204085508"
+  },
+  {
+   "name": "Super Return",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Super_Return_Recall_Effect.png/revision/latest?cb=20211204084825"
+  },
+  {
+   "name": "Thunder Returns",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/77/Thunder_Returns_Recall_Effect.png/revision/latest?cb=20211204084510"
+  },
+  {
+   "name": "Transformers",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/We_are_here%2C_we_are_waiting_Recall_Effect.png/revision/latest?cb=20211204082621"
+  },
+  {
+   "name": "Vale Hero",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e4/Return_of_the_Storm_Recall_Effect.png/revision/latest?cb=20211204084352"
+  },
+  {
+   "name": "Valir Legend",
+   "enabled": true
+  },
+  {
+   "name": "Venom",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/V.E.N.O.M_Skin_Exclusive_Recall_Effect.png/revision/latest?cb=20211204084204"
+  },
+  {
+   "name": "Windsacks",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Carp_Windsocks_Fluttering~.png/revision/latest?cb=20211204090100"
+  },
+  {
+   "name": "Zodiac",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Star_Cluster_Recall_Effect.png/revision/latest?cb=20211204084106"
+  },
+  {
+   "name": "recall bayond the clouds",
+   "enabled": true
+  },
+  {
+   "name": "umamusune",
+   "enabled": true
+  },
+  {
+   "name": "Atomic Pop",
+   "enabled": true
+  },
+  {
+   "name": "Blazing (on Blazing West)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Blazing_West_Recall_Effect.png/revision/latest?cb=20211204084612"
+  },
+  {
+   "name": "Golden Month",
+   "enabled": true
+  },
+  {
+   "name": "Halloween",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Halloween_Recall_Effect.png/revision/latest?cb=20211204090139"
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Light_%26_Dark_Recall_Effect.png/revision/latest?cb=20211204090039"
+  },
+  {
+   "name": "M1 Glory 2019",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/2019_M1_Glory_Recall_Effect.png/revision/latest?cb=20211204085025"
+  },
+  {
+   "name": "M2 Glory",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/M2_Glory_Recall_Effect.png/revision/latest?cb=20211204084440"
+  },
+  {
+   "name": "M3 Glorius Return (on M3 Glorious Return)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/81/M3_Glorious_Return_Recall_Effect.png/revision/latest?cb=20211204083651"
+  },
+  {
+   "name": "M4",
+   "enabled": true
+  },
+  {
+   "name": "M5",
+   "enabled": true
+  },
+  {
+   "name": "M7 (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "M7",
+   "enabled": true
+  },
+  {
+   "name": "Party King",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Party_King_Recall_Effect.png/revision/latest?cb=20211204084739"
+  },
+  {
+   "name": "Party Star",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Party_Star_Recall_Effect.png/revision/latest?cb=20211204084334"
+  },
+  {
+   "name": "Sparkle",
+   "enabled": true
+  },
+  {
+   "name": "Starwars",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/MLBB_x_Star_Wars_Recall_Effect.png/revision/latest?cb=20210712121945"
+  },
+  {
+   "name": "Stellar briliance (on Stellar Brilliance)",
+   "enabled": true
+  },
+  {
+   "name": "Transformer",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/We_are_here%2C_we_are_waiting_Recall_Effect.png/revision/latest?cb=20211204082621"
+  },
+  {
+   "name": "Attack on Titan (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Seal Of Anvil (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on 515 Shuttle!)",
+   "enabled": true
+  },
+  {
+   "name": "Annual Star (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Converg Blade (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Annual Star (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Atomic Pop)",
+   "enabled": false
+  },
+  {
+   "name": "Black Void (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Fnop (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Geekid (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M6 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Rora (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Rsg (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Sario (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Seal Of Anvil (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Eternal Flower (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Btc (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Dashing Cat (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Dashing Cat (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Sario (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Golden Month)",
+   "enabled": true
+  },
+  {
+   "name": "Annual Star (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Btc (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Geekid (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Sario (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "BTC (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Light & Dark)",
+   "enabled": false
+  },
+  {
+   "name": "Geekid (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true
+  },
+  {
+   "name": "NeoBeast V2 (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "fire crown (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fnop (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fore Crown (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Rsg (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Fnop (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Nexus Sea (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Rora (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Rsg (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Sario (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Rora (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Rbl (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on M6)",
+   "enabled": true
+  },
+  {
+   "name": "Dashing Cat (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Iternal Season (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "M7",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Nexus Sea (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Converg blade (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Fcap (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Fnop (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Geekid (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Hxh (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "M6 (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Rbl (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Rora (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Rsg (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Seal Of Anvil (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Eternal Flower (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Sowman (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Tlid (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Tnc (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "tlph (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Btc (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Jawa Jawa (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Party Star)",
+   "enabled": true
+  },
+  {
+   "name": "Dashing Cat (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Flcn (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Navi (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Sparkle)",
+   "enabled": true
+  },
+  {
+   "name": "Annual Star (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Attack on Titan (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Black Void (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Btc (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Dashing Cat (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Dewa (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Evos (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Fanny Legend (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Fnof (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Geekid (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Itachi (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Lucky Golden Egg (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Naruto (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Orochi (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Rbl (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Rsg (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessel (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Zeus (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Stellar Brilliance)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Stellar Brilliance)",
+   "enabled": true
+  },
+  {
+   "name": "Btc (on Transformer)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Transformer)",
+   "enabled": true
+  },
+  {
+   "name": "Tlph (on Transformer)",
+   "enabled": true
+  },
+  {
+   "name": "iternal Season (on Transformer)",
+   "enabled": true
+  },
+  {
+   "name": "Classic",
+   "enabled": true
+  },
+  {
+   "name": "M1 Glory",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West",
+   "enabled": true
+  },
+  {
+   "name": "Carp Winds",
+   "enabled": true
+  },
+  {
+   "name": "Christmas",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark",
+   "enabled": true
+  },
+  {
+   "name": "Fire crown",
+   "enabled": true
+  },
+  {
+   "name": "Halloween",
+   "enabled": true
+  },
+  {
+   "name": "Emerald Royalty",
+   "enabled": true
+  },
+  {
+   "name": "K.O.F",
+   "enabled": true
+  },
+  {
+   "name": "Return of the Hero",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn",
+   "enabled": true
+  },
+  {
+   "name": "M1 Champion",
+   "enabled": true
+  },
+  {
+   "name": "MCL Tournament",
+   "enabled": true
+  },
+  {
+   "name": "Oriental Fighters",
+   "enabled": true
+  },
+  {
+   "name": "Party king",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Eternity",
+   "enabled": true
+  },
+  {
+   "name": "Sky Guardian",
+   "enabled": true
+  },
+  {
+   "name": "Snowman",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival",
+   "enabled": true
+  },
+  {
+   "name": "S.A.B.E.R",
+   "enabled": true
+  },
+  {
+   "name": "Star Cluster",
+   "enabled": true
+  },
+  {
+   "name": "Starlight",
+   "enabled": true
+  },
+  {
+   "name": "Summer Gala",
+   "enabled": true
+  },
+  {
+   "name": "Super Return",
+   "enabled": true
+  },
+  {
+   "name": "MSC 2021",
+   "enabled": true
+  },
+  {
+   "name": "Venom",
+   "enabled": true
+  },
+  {
+   "name": "Wave world",
+   "enabled": true
+  },
+  {
+   "name": "Thunder Return",
+   "enabled": true
+  },
+  {
+   "name": "Bounty Rush",
+   "enabled": true
+  },
+  {
+   "name": "M2",
+   "enabled": true
+  },
+  {
+   "name": "Alucard Legend",
+   "enabled": true
+  },
+  {
+   "name": "Gusion Legend",
+   "enabled": true
+  },
+  {
+   "name": "Gord Legend",
+   "enabled": true
+  },
+  {
+   "name": "Miya Legend",
+   "enabled": true
+  },
+  {
+   "name": "Saber Legend",
+   "enabled": true
+  },
+  {
+   "name": "Lesley Legend",
+   "enabled": true
+  },
+  {
+   "name": "Granger Legend",
+   "enabled": true
+  },
+  {
+   "name": "Storm Return",
+   "enabled": true
+  },
+  {
+   "name": "S.T.U.N",
+   "enabled": true
+  },
+  {
+   "name": "Future Return",
+   "enabled": true
+  },
+  {
+   "name": "Starwars",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports",
+   "enabled": true
+  },
+  {
+   "name": "Homebound",
+   "enabled": true
+  },
+  {
+   "name": "Roger M3",
+   "enabled": true
+  },
+  {
+   "name": "Darkest Return",
+   "enabled": true
+  },
+  {
+   "name": "Transformers",
+   "enabled": true
+  },
+  {
+   "name": "Valir Legend",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Party",
+   "enabled": true
+  },
+  {
+   "name": "Guinevere Legend",
+   "enabled": true
+  },
+  {
+   "name": "515 Mworld",
+   "enabled": true
+  },
+  {
+   "name": "Foreboding Return",
+   "enabled": true
+  },
+  {
+   "name": "Enticing Return",
+   "enabled": true
+  },
+  {
+   "name": "Black void",
+   "enabled": true
+  },
+  {
+   "name": "Saint Seiya",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Franco Legend",
+   "enabled": true
+  },
+  {
+   "name": "Atomic pop",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend",
+   "enabled": true
+  },
+  {
+   "name": "Dragon",
+   "enabled": true
+  },
+  {
+   "name": "Ducati",
+   "enabled": true
+  },
+  {
+   "name": "Golden egg",
+   "enabled": true
+  },
+  {
+   "name": "Neobeasts",
+   "enabled": true
+  },
+  {
+   "name": "Annual Star Angela",
+   "enabled": true
+  },
+  {
+   "name": "M5",
+   "enabled": true
+  },
+  {
+   "name": "Yu Zhong M5 Primer",
+   "enabled": true
+  },
+  {
+   "name": "Ethereal Butterfly",
+   "enabled": true
+  },
+  {
+   "name": "Mistbenders",
+   "enabled": true
+  },
+  {
+   "name": "Freya Legend",
+   "enabled": true
+  },
+  {
+   "name": "AOT",
+   "enabled": true
+  },
+  {
+   "name": "KOF'97",
+   "enabled": true
+  },
+  {
+   "name": "MRL v1",
+   "enabled": true
+  },
+  {
+   "name": "MRL v2",
+   "enabled": true
+  },
+  {
+   "name": "Soul Vessels",
+   "enabled": true
+  },
+  {
+   "name": "TNC",
+   "enabled": true
+  },
+  {
+   "name": "EVOS",
+   "enabled": true
+  },
+  {
+   "name": "FCAP",
+   "enabled": true
+  },
+  {
+   "name": "FNOP",
+   "enabled": true
+  },
+  {
+   "name": "GEEK",
+   "enabled": true
+  },
+  {
+   "name": "OMG",
+   "enabled": true
+  },
+  {
+   "name": "RBL",
+   "enabled": true
+  },
+  {
+   "name": "RORA",
+   "enabled": true
+  },
+  {
+   "name": "RSG",
+   "enabled": true
+  },
+  {
+   "name": "TLID",
+   "enabled": true
+  },
+  {
+   "name": "TLPH",
+   "enabled": true
+  },
+  {
+   "name": "Naruto",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on 515 Shuttle)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on 5th Anniversary)",
+   "enabled": true
+  },
+  {
+   "name": "Atomic Pop (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Blazing West)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Christmas)",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports",
+   "enabled": true
+  },
+  {
+   "name": "ECHO",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle",
+   "enabled": true
+  },
+  {
+   "name": "Party King",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope",
+   "enabled": true
+  },
+  {
+   "name": "Transformers",
+   "enabled": true
+  },
+  {
+   "name": "Christmas",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters",
+   "enabled": true
+  },
+  {
+   "name": "Halloween",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily",
+   "enabled": true
+  },
+  {
+   "name": "Snowman",
+   "enabled": true
+  },
+  {
+   "name": "Super Return",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026",
+   "enabled": true
+  },
+  {
+   "name": "QMS3",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025",
+   "enabled": true
+  },
+  {
+   "name": "SPD",
+   "enabled": true
+  },
+  {
+   "name": "WOF",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025",
+   "enabled": true
+  },
+  {
+   "name": "40mall",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02",
+   "enabled": true
+  },
+  {
+   "name": "SAM",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4",
+   "enabled": true
+  },
+  {
+   "name": "ProI",
+   "enabled": true
+  },
+  {
+   "name": "YKS",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Dragon Mark)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on EVOS Glory Classic)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Party King)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Spring Festival)",
+   "enabled": true
+  },
+  {
+   "name": "Summer Gala (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Summer Gala)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on Super Return)",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil Crawlers (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Wonder Park (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Savage Return (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glory (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M4 Champion (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glory (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M5 Prime (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glory (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Fnatic ONIC PH M6 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M6 Prime (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glory (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M7 Prime (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS Glory Classic (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "ONIC MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "AP Bren MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam ID (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "RSG PH (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "TNC Pro Team (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Aurora Gaming (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "AURA MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA United (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Rebellion Esports (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Omega Esports (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Team Spirit MPL (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Blacklist International (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Bren Esports (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "ECHO (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "515 Shuttle (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Party King (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "5th Anniversary (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants 2024 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Return of Hope (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Transformers (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Aspirants Unite (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Blazing West (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Halloween (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Snow and Ice (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn Soul (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Sword (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Homebound Lily (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Super Return (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Street Fighter 6 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "SG 2025 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "SPD (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "WOF (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "NDXG 2025 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "40mall (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "ProQ02 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "SAM (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "ProI (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "YKS (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Zhaiyue 2025 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB × Ducati",
+   "enabled": true
+  },
+  {
+   "name": "(Lama)Recall S.T.U.N",
+   "enabled": true
+  },
+  {
+   "name": "515 Party",
+   "enabled": true
+  },
+  {
+   "name": "Carp Winds",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Christmas",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown (old)",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown",
+   "enabled": true
+  },
+  {
+   "name": "Halloween",
+   "enabled": true
+  },
+  {
+   "name": "M1 Champion 2019",
+   "enabled": true
+  },
+  {
+   "name": "M1 Champion",
+   "enabled": true
+  },
+  {
+   "name": "M2 Champion",
+   "enabled": true
+  },
+  {
+   "name": "Esmeralda Superhero",
+   "enabled": true
+  },
+  {
+   "name": "Recall S.T.U.N",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (old)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil",
+   "enabled": true
+  },
+  {
+   "name": "Star Wars",
+   "enabled": true
+  },
+  {
+   "name": "Gusion Legend",
+   "enabled": true
+  },
+  {
+   "name": "Alucard Legend",
+   "enabled": true
+  },
+  {
+   "name": "Gord Legend",
+   "enabled": true
+  },
+  {
+   "name": "Gusion Legend (old)",
+   "enabled": true
+  },
+  {
+   "name": "Lesley Legend",
+   "enabled": true
+  },
+  {
+   "name": "Miya Legend",
+   "enabled": true
+  },
+  {
+   "name": "Saber Legend",
+   "enabled": true
+  },
+  {
+   "name": "Snowman",
+   "enabled": true
+  },
+  {
+   "name": "Bounty Rush",
+   "enabled": true
+  },
+  {
+   "name": "Carp Winds",
+   "enabled": true
+  },
+  {
+   "name": "Chou Hero",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Mark",
+   "enabled": true
+  },
+  {
+   "name": "Emerald Royalty",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Eternity",
+   "enabled": true
+  },
+  {
+   "name": "Fire Crown",
+   "enabled": true
+  },
+  {
+   "name": "KOF",
+   "enabled": true
+  },
+  {
+   "name": "Lancelot Hero",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark",
+   "enabled": true
+  },
+  {
+   "name": "Lightborn",
+   "enabled": true
+  },
+  {
+   "name": "MCL Tournament",
+   "enabled": true
+  },
+  {
+   "name": "MSC",
+   "enabled": true
+  },
+  {
+   "name": "Oriental Fighters",
+   "enabled": true
+  },
+  {
+   "name": "Saber Legend",
+   "enabled": true
+  },
+  {
+   "name": "Sky Guardian",
+   "enabled": true
+  },
+  {
+   "name": "Spring Festival",
+   "enabled": true
+  },
+  {
+   "name": "Starlight",
+   "enabled": true
+  },
+  {
+   "name": "Summer Gala",
+   "enabled": true
+  },
+  {
+   "name": "Super Hero",
+   "enabled": true
+  },
+  {
+   "name": "Venom",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Classic_Recall_Effect.png/revision/latest?cb=20211204090007"
+  },
+  {
+   "name": "DEWA",
+   "enabled": true
+  },
+  {
+   "name": "Omega",
+   "enabled": true
+  },
+  {
+   "name": "Avatar of Time",
+   "enabled": true
+  },
+  {
+   "name": "Cyber Dragon",
+   "enabled": true
+  },
+  {
+   "name": "Fortification",
+   "enabled": true
+  },
+  {
+   "name": "King of Fighter",
+   "enabled": true
+  },
+  {
+   "name": "Neo Beast",
+   "enabled": true
+  },
+  {
+   "name": "Orochi",
+   "enabled": true
+  },
+  {
+   "name": "Rythmetic Echo",
+   "enabled": true
+  },
+  {
+   "name": "Shadow Knight",
+   "enabled": true
+  },
+  {
+   "name": "Shadow Wisdom",
+   "enabled": true
+  },
+  {
+   "name": "Return of Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Wings of Judgement",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin",
+   "enabled": true
+  },
+  {
+   "name": "HXH",
+   "enabled": true
+  },
+  {
+   "name": "Converg Blade",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Naruto",
+   "enabled": true
+  },
+  {
+   "name": "Big Seal of Anvil",
+   "enabled": true
+  },
+  {
+   "name": "M6",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob",
+   "enabled": true
+  },
+  {
+   "name": "Light & Dark (restore original)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Light_%26_Dark_Recall_Effect.png/revision/latest?cb=20211204090039"
+  },
+  {
+   "name": "GEEKID (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "HXH (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Converg Blade (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Naruto (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "M6 (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Blazing West Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spogebob (on Blazing West Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "GEEKID (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast v2 (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Naruto (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on MLBB X Star Wars Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Converg Blade (on The 5th Anniversary Is Here!)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Naruto (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "HXH (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Naruto (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M4 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "GEEKID (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "HXH (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Naruto (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "M6 (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on Atomic Pop Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "DEWA (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Kinshin (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "HXH (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Naruto (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M5 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on SPARKLE Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on M6 Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Spongebob (on GOLDEN MONTH Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Alpha Legend",
+   "enabled": true
+  },
+  {
+   "name": "Kagura Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star",
+   "enabled": true
+  },
+  {
+   "name": "YZ Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on M3)",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "M3 (on Naruto)",
+   "enabled": true
+  },
+  {
+   "name": "Oriental Fighter (on Naruto)",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on Oriental Fighter)",
+   "enabled": true
+  },
+  {
+   "name": "Vale Annual Star (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Classic Recall (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Champion",
+   "enabled": true
+  },
+  {
+   "name": "Firecrown",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Exorcists",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Saint Seiya Recall Effect",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend Recall",
+   "enabled": true
+  },
+  {
+   "name": "The Oriental Fighters (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Firecrown (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Return of the Sword (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Exorcists (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Saint Seiya Recall Effect (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Return of Hope (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Firecrown (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "Return of the Sword (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Eternal Flower (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Exorcists (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Saint Seiya Recall Effect (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend Recall (on MLBB x Star Wars)",
+   "enabled": true
+  },
+  {
+   "name": "515 2022 (M-World) (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "The Return of the Exorcists (on 515 2022 (M-World))",
+   "enabled": true
+  },
+  {
+   "name": "MLBB X Saint Seiya Recall Effect (on 515 2022 (M-World))",
+   "enabled": true
+  },
+  {
+   "name": "Snowman (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Firecrown (on Snowman)",
+   "enabled": false
+  },
+  {
+   "name": "The Return of the Exorcists (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend Recall (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Return (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "Firecrown (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Lunox Legend Recall (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Classic_Recall_Effect.png/revision/latest/scale-to-width-down/100?cb=20211204090007"
+  },
+  {
+   "name": "S.A.B.E.R Skin Exclusive",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/S.A.B.E.R_Skin_Exclusive_Recall_Effect.png"
+  },
+  {
+   "name": "V.E.N.O.M Skin Exclusive",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/V.E.N.O.M_Skin_Exclusive_Recall_Effect.png"
+  },
+  {
+   "name": "Return of Hope",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Return_of_Hope_Recall_Effect.png"
+  },
+  {
+   "name": "Blazing Bounties",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3b/Blazing_Bounties_Recall_Effect.png"
+  },
+  {
+   "name": "We are here, we are waiting",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/We_are_here%2C_we_are_waiting_Recall_Effect.png"
+  },
+  {
+   "name": "Fnatic ONIC PH",
+   "enabled": true
+  },
+  {
+   "name": "Falcons AP.Bren",
+   "enabled": true
+  },
+  {
+   "name": "Cosmic Gleam",
+   "enabled": true
+  },
+  {
+   "name": "Obsidian Blade",
+   "enabled": true
+  },
+  {
+   "name": "Rhythmic Echo Recall Effect (on Beyond Legacy! Asian Glory Recall Effect)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid ID (on Atomic Pop)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Black Void)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Golden Month 2025)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Golden Month 2026)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Seal of Anvil)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Falcons (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS (on Halloween)",
+   "enabled": true
+  },
+  {
+   "name": "Julian Naruto (on Seal of Anvil)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Classic_Recall_Effect.png/revision/latest?cb=20211204090007"
+  },
+  {
+   "name": "Seal of Anvil (on Light & Dark)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Seal_of_Anvil_Crawlers_Recall_Effect.png/revision/latest?cb=20211204084955"
+  },
+  {
+   "name": "Team Liquid PH (on Light & Dark)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid ID (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on M3 Glorious Return)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Geek Fam (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid ID (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on M4)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on M5)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI (on Fire Crown)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI (on Seal of Anvil)",
+   "enabled": true
+  },
+  {
+   "name": "NAVI (on Team Liquid PH)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Black Void)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Golden Month 2026)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on M7)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Seal of Anvil)",
+   "enabled": true
+  },
+  {
+   "name": "Neobeast V2 (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "EVOS (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid ID (on The Oriental Fighters)",
+   "enabled": true
+  },
+  {
+   "name": "Seal of Anvil (on Return of Storm)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Seal_of_Anvil_Crawlers_Recall_Effect.png/revision/latest?cb=20211204084955"
+  },
+  {
+   "name": "Team Liquid PH (on Return of Storm)",
+   "enabled": true
+  },
+  {
+   "name": "Seal Of Anvil (on Return of Sword)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Seal_of_Anvil_Crawlers_Recall_Effect.png/revision/latest?cb=20211204084955"
+  },
+  {
+   "name": "SpongeBob (on Fire Crown)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Saint Seiya)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Seal of Anvil)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Snowman)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid ID (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "Team Liquid PH (on Super Return)",
+   "enabled": true
+  }
+ ],
+ "eliminations": [
+  {
+   "name": "Alpha Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/31/Darkest_Takedown_Elimination_Effect.png/revision/latest?cb=20211204083749"
+  },
+  {
+   "name": "Aspirants",
+   "enabled": true
+  },
+  {
+   "name": "Blackist",
+   "enabled": true
+  },
+  {
+   "name": "Brens",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/M2_Champion_Elimination_Effect.png/revision/latest?cb=20211204083823"
+  },
+  {
+   "name": "Calamity End",
+   "enabled": true
+  },
+  {
+   "name": "Esme Hero",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Elimination_of_the_Future_Elimination_Effect.png/revision/latest?cb=20210712121922"
+  },
+  {
+   "name": "Evos",
+   "enabled": true
+  },
+  {
+   "name": "Exorcist",
+   "enabled": true
+  },
+  {
+   "name": "Ghost",
+   "enabled": true
+  },
+  {
+   "name": "HelloKitty",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Knockout_Uh%2C_Next_Time_Elimination_Effect.png/revision/latest?cb=20220307094032"
+  },
+  {
+   "name": "K.O",
+   "enabled": true
+  },
+  {
+   "name": "K.o",
+   "enabled": true
+  },
+  {
+   "name": "Kishin Densetsu",
+   "enabled": true
+  },
+  {
+   "name": "Kungfu",
+   "enabled": true
+  },
+  {
+   "name": "M3",
+   "enabled": true
+  },
+  {
+   "name": "Moskov Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Foreboding_Takedown_Elimination_Effect.png/revision/latest?cb=20220626162857"
+  },
+  {
+   "name": "Mworld",
+   "enabled": true
+  },
+  {
+   "name": "Rip",
+   "enabled": true
+  },
+  {
+   "name": "Saint Seiya",
+   "enabled": true
+  },
+  {
+   "name": "Selena Abyss",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f7/Enticing_Takedown_Elimination_Effect.png/revision/latest?cb=20220115045440"
+  },
+  {
+   "name": "Spongebob",
+   "enabled": true
+  },
+  {
+   "name": "Stun",
+   "enabled": true
+  },
+  {
+   "name": "Super Kill",
+   "enabled": true
+  },
+  {
+   "name": "The Sword",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/The_Elimination_of_The_Sword_Elimination_Effect.png/revision/latest?cb=20211204075444"
+  },
+  {
+   "name": "Thunder Strike",
+   "enabled": true
+  },
+  {
+   "name": "Transformers",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Knockout_Elimination_Effect.png/revision/latest?cb=20210907052054"
+  },
+  {
+   "name": "Vale Hero",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e4/Return_of_the_Storm_Recall_Effect.png/revision/latest?cb=20211204084352"
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "40mall Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "515! Knockout!",
+   "enabled": true
+  },
+  {
+   "name": "All-Star Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "ALLSTAR 2025 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Anniversary 2024 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Anniversary 2025 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "AS2024 S new Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "cangpin 01 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Champion's Domination",
+   "enabled": true
+  },
+  {
+   "name": "Darkest Takedown",
+   "enabled": true
+  },
+  {
+   "name": "Dragon Warrior Strikes",
+   "enabled": true
+  },
+  {
+   "name": "ECHO Champion Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Elimination of the Storm",
+   "enabled": true
+  },
+  {
+   "name": "Enticing Takedown",
+   "enabled": true
+  },
+  {
+   "name": "erciyuan 2 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "erciyuan 3 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Foreboding Takedown",
+   "enabled": true
+  },
+  {
+   "name": "Gas Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Joyous Party",
+   "enabled": true
+  },
+  {
+   "name": "Jujutsu Kaisen Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "K.O",
+   "enabled": true
+  },
+  {
+   "name": "Knockout - Uh, Next Time",
+   "enabled": true
+  },
+  {
+   "name": "Knockout",
+   "enabled": true
+  },
+  {
+   "name": "Leomord Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "M1 Champion Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "M2 Champion Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "M3 Champion Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "M3 Glorious Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M4 Glorious Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M5 Champion Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M5 Glorious Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M6 FNOP Champion Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M6 Glorious Takedown",
+   "enabled": true
+  },
+  {
+   "name": "M7 Glorious Takedown",
+   "enabled": true
+  },
+  {
+   "name": "MCLLOW Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Saint Seiya Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "MLBB x Star Wars Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "OPPO 2025 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "ORO Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "PIXIV4 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Pro I Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Pro J Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "pro s Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Pro Z Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "PROQ new Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "proq02 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Pros02 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "QMS3 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "qumoshi 2 new Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "R.I.P",
+   "enabled": true
+  },
+  {
+   "name": "Ramadan 2026 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "Roaming Ghost",
+   "enabled": true
+  },
+  {
+   "name": "SAM Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "SBGJ Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "selena new Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "SF Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "shuqi Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "SPD Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "STAR",
+   "enabled": true
+  },
+  {
+   "name": "Starlight",
+   "enabled": true
+  },
+  {
+   "name": "Strike of Hope",
+   "enabled": true
+  },
+  {
+   "name": "Super Kill",
+   "enabled": true
+  },
+  {
+   "name": "The Elimination of the Exorcists",
+   "enabled": true
+  },
+  {
+   "name": "The Elimination of the Sword",
+   "enabled": true
+  },
+  {
+   "name": "Time to Celebrate",
+   "enabled": true
+  },
+  {
+   "name": "WOF Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "xiariji Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "xingguang 2 Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "YKS Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "zhaiyue2024high Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "zhou superhero Elimination Effect",
+   "enabled": true
+  },
+  {
+   "name": "(Lama) Eliminasi S.T.U.N",
+   "enabled": true
+  },
+  {
+   "name": "Arrival of Esmeralda",
+   "enabled": true
+  },
+  {
+   "name": "515 S.T.U.N.",
+   "enabled": true
+  },
+  {
+   "name": "515 Party",
+   "enabled": true
+  },
+  {
+   "name": "Chou Hero",
+   "enabled": true
+  },
+  {
+   "name": "R.I.P.",
+   "enabled": true
+  },
+  {
+   "name": "Calamity End",
+   "enabled": true
+  },
+  {
+   "name": "EVOS",
+   "enabled": true
+  },
+  {
+   "name": "Roaming Ghost",
+   "enabled": true
+  },
+  {
+   "name": "KO",
+   "enabled": true
+  },
+  {
+   "name": "Lancelot Hero",
+   "enabled": true
+  },
+  {
+   "name": "Star",
+   "enabled": true
+  },
+  {
+   "name": "Super Return",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Classic_Elimination_Effect.png/revision/latest?cb=20211204075319"
+  },
+  {
+   "name": "M2 Champion",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/M2_Champion_Elimination_Effect.png/revision/latest?cb=20211204083823"
+  },
+  {
+   "name": "Elimination of Future",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Elimination_of_the_Future_Elimination_Effect.png/revision/latest?cb=20210712121922"
+  },
+  {
+   "name": "Elimination of the Sword",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/The_Elimination_of_The_Sword_Elimination_Effect.png/revision/latest?cb=20211204075444"
+  },
+  {
+   "name": "Calamity Ends",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Calamity%27s_End_Elimination_Effect.png/revision/latest?cb=20211204075354"
+  },
+  {
+   "name": "M3 Takedown",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/M3_Glorious_Takedown_Elimination_Effect.png/revision/latest?cb=20211204083758"
+  },
+  {
+   "name": "Thunder Strikes",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Thunder_Strikes_Elimination_Effect.png/revision/latest?cb=20211204075809"
+  },
+  {
+   "name": "Champion Domination",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Champion%27s_Domination_Elimination_Effect.png/revision/latest?cb=20211204075721"
+  },
+  {
+   "name": "Kinshin Densetsu",
+   "enabled": true
+  },
+  {
+   "name": "Shadow Wisdom",
+   "enabled": true
+  },
+  {
+   "name": "Crash",
+   "enabled": true
+  },
+  {
+   "name": "K.O 97'kof",
+   "enabled": true
+  },
+  {
+   "name": "K.O Starlight",
+   "enabled": true
+  },
+  {
+   "name": "K.O Transformers",
+   "enabled": true
+  },
+  {
+   "name": "Mistbender",
+   "enabled": true
+  },
+  {
+   "name": "Sanrio",
+   "enabled": true
+  },
+  {
+   "name": "Classic Onic 2024",
+   "enabled": true
+  },
+  {
+   "name": "Classic (restore original)",
+   "enabled": true
+  },
+  {
+   "name": "KOF K.O",
+   "enabled": true
+  },
+  {
+   "name": "Elimination of the Future",
+   "enabled": true,
+   "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Elimination_of_the_Future_Elimination_Effect.png"
+  },
+  {
+   "name": "Kishin Densetsu (on Saint Seiya)",
+   "enabled": true
+  },
+  {
+   "name": "Kishin Densetsu (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on 8th Birthday)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on 9th Birthday)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Aspirants)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Jujutsu Kaisen)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on K.O Starlight)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Saint Seiya)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Sanrio)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Starwars)",
+   "enabled": true
+  },
+  {
+   "name": "SpongeBob (on Transformers)",
+   "enabled": true
+  }
+ ],
+ "maps": [
+  {
+   "name": "Land of Dawn (original)",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – All Star 2026",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – All Star Harmonia",
+   "enabled": false
+  },
+  {
+   "name": "Sanctum Island – Aurora",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Beach",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Beach",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Beach",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Celestial Palace",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – China HD",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Cloud",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Cosmic",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Damaged Roads",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Day & Night",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Forest",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Forest",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Golden M7",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Golden M7 v2",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Green Mountains",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Green Mountains",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Harmonia Night",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Hello Kitty Island",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Konoha Village",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Konoha Village",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Konoha Village",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Lava",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – League Legend",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Lotus",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Meadow",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Morning",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Shallow Waters",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Spring",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Spring",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Sunset",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Winter Afternoon",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Winter Night",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – imperial Sanctuary",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – imperial Sanctuary",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – old",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night Beach",
+   "enabled": true
+  },
+  {
+   "name": "Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "League of Legends",
+   "enabled": true
+  },
+  {
+   "name": "MPL",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – Old Season 1",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – Old Celestial Palace",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – HD",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – China",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – China",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – League of Legends",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – M World",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – M World",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary (original)",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary (original)",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "Imperial Sanctuary – Celestial Palace",
+   "enabled": true
+  },
+  {
+   "name": "Old 2016 Map",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island (original)",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night Mode",
+   "enabled": true
+  },
+  {
+   "name": "Sanctum Island – Night Mode",
+   "enabled": true
+  }
+ ]
+}
